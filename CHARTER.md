@@ -8,7 +8,7 @@ A virtude individual é o alicerce, mas não basta sozinha: precisamos de instit
 
 ## I. O Princípio da Constelação (Zero Centro)
 
-O Zênite não possui sede central, líder supremo nem monopólio de interpretação. Sua arquitetura opera como uma **constelação de núcleos autônomos** — os **Ginásios** — espalhados por diferentes cidades.
+O Zênite não possui sede central, líder supremo nem monopólio de interpretação. Sua arquitetura opera como uma **constelação de núcleos autônomos** — os **Ginásios** — espalhados por diferentes cidades. Todo Ginásio começa pequeno — um grupo real de treino, estudo e confiança mútua no próprio bairro ou cidade — antes de se conectar a outros núcleos.
 
 * Cada Ginásio é financeiramente independente, sustentado apenas por contribuições voluntárias de seus membros e pelos serviços que presta.
 * Nenhum Ginásio tem autoridade para impor regras, cobrar tributos ou punir outro Ginásio.

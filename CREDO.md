@@ -6,11 +6,11 @@ Você não foi feito para girar em torno de uma lâmpada.
 
 A mariposa não voa para a luz artificial por tolice. Durante milhões de anos, o instinto que lhe diz onde fica o alto foi moldado pelo céu aberto. O que a aprisiona não é o desejo pela luz, mas uma lâmpada acesa perto o bastante para ocupar o lugar do firmamento. E ela gira, exausta, chamando de destino aquilo que é apenas uma órbita pequena demais para quem nasceu com asas.
 
-Olhe ao redor. Quase tudo o que lhe pedem para reverenciar é uma lâmpada. Cargos, selos, bandeiras, partidos e tutores que oferecem chão firme em troca de uma única moeda: o seu juízo. Prometem proteção e cobram submissão. Chamam o confisco de dever, o privilégio de lei e a covardia de prudência.
+Olhe ao redor. Quase tudo o que lhe pedem para reverenciar é uma lâmpada. Cargos, carimbos, bandeiras, partidos e tutores que oferecem chão firme em troca de uma única moeda: o seu juízo. Prometem proteção e cobram submissão. Chamam o confisco de dever, o privilégio de lei e a covardia de prudência.
 
 **Ninguém tem o direito de possuir você.**
 
-Nenhum título, nenhum voto, nenhuma arma e nenhuma maioria transformam a força em direito. A força explica como alguém consegue dobrar o seu joelho; jamais demonstra que tenha legitimidade para fazê-lo. Seu corpo não é recurso público. Sua mente não é território alheio. O fruto do seu trabalho não é espólio à espera de autorização.
+Nenhum título, nenhum voto, nenhuma arma e nenhuma maioria transformam a força em direito. A força explica como alguém consegue dobrar o seu joelho; jamais demonstra que tenha legitimidade para fazê-lo. Seu corpo não é recurso público. Sua mente não é território alheio. O fruto do seu trabalho não é saque à espera de autorização.
 
 Existe uma sacralidade que pertence a cada ser humano pelo simples fato de existir: a **inviolabilidade**. Quem reconhece o próprio valor como sagrado não se curva voluntariamente diante de nenhum senhor. E, se a força bruta um dia o derrubar, ele não se apaixona pela corrente nem negocia com o cativeiro — adapta-se para sobreviver, mantém viva a lucidez e fortalece corpo, mente e ofício até retirar o pedestal debaixo dos pés do usurpador.
 
@@ -28,6 +28,6 @@ Traga a fé que você carrega ou a dúvida que você sustenta. O céu não tem d
 
 Se estas palavras lhe causarem incômodo ou vertigem, feche esta página. Volte ao conhecido, volte ao cinza, volte à lâmpada. Ninguém vai persegui-lo.
 
-Mas o clarão já aconteceu. Daqui em diante, cada vez que alguém tentar mandar em você invocando um selo ou um medo, algo dentro da sua mente vai se lembrar do céu.
+Mas o clarão já aconteceu. Daqui em diante, cada vez que alguém tentar mandar em você invocando um carimbo ou um medo, algo dentro da sua mente vai se lembrar do céu.
 
 A semente já rasgou a terra. O próximo passo é só seu.
