@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Zênite
+  structure:
+    - type: space
+      key: zenite
+      title: Zênite
+      path: zenite
+      default: true
+      content:
+        directory: /
