@@ -1,6 +1,6 @@
 # Sumário
 
-* [O Credo Solar](README.md)
+* [O Credo](README.md)
 * [Fundamentos](FUNDAMENTOS.md)
-* [O Códice Solar](CODEX.md)
+* [O Códice](CODEX.md)
 * [A Carta dos Núcleos e Pactos](CHARTER.md)

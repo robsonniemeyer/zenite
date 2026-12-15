@@ -1,4 +1,4 @@
-# O Credo Solar
+# O Credo
 
 *Zênite — Filosofia prática de autonomia, disciplina e pactos livres*
 
@@ -14,7 +14,9 @@ Olhe ao redor. Quase tudo o que lhe pedem para reverenciar é uma lâmpada. Carg
 
 Nenhum título, nenhum voto, nenhuma arma e nenhuma maioria transformam a força em direito. A força explica como alguém consegue dobrar o seu joelho; jamais demonstra que tenha legitimidade para fazê-lo. Seu corpo não é recurso público. Sua mente não é território alheio. O fruto do seu trabalho não é saque à espera de autorização.
 
-Existe uma sacralidade que pertence a cada ser humano pelo simples fato de existir: a **inviolabilidade**. Quem reconhece o próprio valor como sagrado não se curva voluntariamente diante de nenhum senhor. E, se a força bruta um dia o derrubar, ele não se apaixona pela corrente nem negocia com o cativeiro — adapta-se para sobreviver, mantém viva a lucidez e fortalece corpo, mente e ofício até retirar o pedestal debaixo dos pés do usurpador.
+Mais da metade da luz que o sol derrama sobre a Terra escapa aos nossos olhos. O que chamamos de escuridão, silêncio, inodoro ou insípido não é vazio de mundo: é apenas o contorno dos nossos receptores — a fronteira onde o mundo continua oculto à nossa percepção. Se nem a luz do meio-dia se revela inteira diante de nós, nenhum governante, nenhum comitê e nenhuma maioria enxerga o bastante para dispor da sua vida como se conhecesse o todo.
+
+Existe uma sacralidade que pertence a cada ser humano pelo simples fato de existir: a **inviolabilidade**. Quem reconhece o próprio valor como sagrado não se curva voluntariamente diante de nenhum senhor. E, se a força bruta um dia o derrubar, ele não se apaixona pela corrente nem se consola com sonhos desarmados de realidade. A força nunca cria direito, mas nenhuma liberdade fica de pé na impotência: ele se adapta para sobreviver, guarda intacta a lucidez e forja corpo, ofício e alianças reais até que o pedestal ceda sob os pés do usurpador.
 
 Pois, como viu La Boétie, todo tirano é um colosso sustentado por mãos emprestadas. Ele vigia com os olhos de quem obedece, golpeia com os braços de quem se omite e pisa as cidades com os pés de quem aceitou o medo como conselheiro. O medo chega antes da escolha — mas é sempre você quem decide se ele governa. **Ou você governa a si mesmo, ou será governado.**
 

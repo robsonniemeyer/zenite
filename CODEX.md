@@ -1,4 +1,4 @@
-# O Códice Solar
+# O Códice
 
 *Prática do Indivíduo Inviolável*
 
@@ -14,7 +14,7 @@ Este códice reúne cinco ritos diários e a disciplina do ritmo solar para subs
    O corpo é a primeira propriedade privada e a primeira fronteira contra qualquer violação. Trate-o com o rigor de quem guarda uma fronteira: forje força e resistência no esforço deliberado, caminhe sob a luz aberta do dia, sustente o próprio vigor com sobriedade e recuse todo vício ou anestesia que domestica a vontade. O vício e a anestesia negociam a liberdade em troca de conforto. Cuidar do corpo com rigor, seja qual for a força que ele tem, é recusar esse negócio.
 
 2. **O Rito do Céu (O Governo de Si)**
-   Antes de reagir às pressões do dia, identifique onde o medo está tentando assumir o comando. O medo chega antes da escolha, mas ser tímido, medroso ou covarde exige sempre *se deixar* governar por ele. Pratique a honestidade do «eu não sei»: trate suas ideias como hipóteses de trabalho, nunca como muletas de identidade. Observe o que hoje tenta ocupar o lugar do céu na sua vida — um cargo, um partido, um aplauso, uma autoridade — e devolva-o ao tamanho real de uma lâmpada.
+   Antes de reagir às pressões do dia, identifique onde o medo está tentando assumir o comando. O medo chega antes da escolha, mas ser tímido, medroso ou covarde exige sempre *se deixar* governar por ele. Pratique a honestidade do «eu não sei»: lembre-se de que escuridão, silêncio, inodoro e insipidez não provam ausência de mundo, apenas o limite dos seus receptores — e que a mente preenche as próprias lacunas com tanta fluidez que costuma confiar mais no que inventou do que no que viu. Trate suas ideias como hipóteses de trabalho, nunca como muletas de identidade. Observe o que hoje tenta ocupar o lugar do céu na sua vida — um cargo, um partido, um aplauso, uma autoridade — e devolva-o ao tamanho real de uma lâmpada.
 
 3. **O Rito da Palavra (O Pacto Inviolável)**
    Torne-se alguém cuja palavra não precisa de juiz, contrato imposto ou ameaça de punição para ser cumprida. Entregue exatamente o que prometeu; não prometa o que não pretende sustentar. Diante de uma escolha duvidosa, leve o princípio ao extremo: *se todos agissem assim, a confiança sobreviveria?* Honre seus pactos voluntários como a continuação consciente da cooperação que ergueu toda civilização duradoura.
@@ -23,7 +23,7 @@ Este códice reúne cinco ritos diários e a disciplina do ritmo solar para subs
    Ao final do dia, faça um exame breve e implacável em silêncio. Pergunte-se duas coisas: *eu me adaptei para viver sem coagir ninguém, ou usei o atalho da força e do privilégio para obter vantagem?* e *o contato inevitável com a coerção ainda me incomoda?* Ninguém se corrompe em um único dia; a corrupção começa quando o abuso deixa de pesar e passa a parecer conveniência. Enquanto o incômodo permanecer vivo, você ainda é dono de si. Corrija a rota enquanto o erro ainda é pequeno.
 
 5. **O Rito da Mão Real (Autodefesa e Independência)**
-   A servidão moderna raramente precisa de correntes; basta tornar o indivíduo incapaz de viver sem sistemas que ele não controla e não pode desligar. Dedique tempo semanal a cultivar competências reais: autodefesa, ofícios técnicos, produção independente de valor, reservas próprias e capacidade de operar sem intermediários burocráticos ou automação cega. Quem sabe fazer, produzir e se defender não implora permissão para existir.
+   A servidão moderna raramente precisa de correntes; basta tornar o indivíduo incapaz de viver sem sistemas que ele não controla e não pode desligar. Diante de pressões prolongadas, a passividade é o atalho automático do organismo; a autonomia é uma capacidade construída no fazer. Dedique tempo semanal a cultivar competências reais: autodefesa proporcional, ofícios técnicos, produção independente de valor, reservas próprias e capacidade de operar sem intermediários burocráticos ou automação cega. Quem sabe fazer, produzir e se defender não transforma a liberdade em fantasia nem implora permissão para existir.
 
 ---
 
@@ -54,7 +54,7 @@ A oposição entre o céu aberto e a lâmpada não é apenas filosófica — ela
 Reconhecer a própria sacralidade significa jamais se curvar voluntariamente a um usurpador. A forma como se responde à usurpação, porém, decide se estamos construindo civilização ou apenas trocando de tirano:
 
 * **Primeiro, retire o pedestal:** Nenhuma dominação dura sem colaboração voluntária, legitimidade moral e obediência automática, mas retirá-las exige organização, não só recusa. Não empreste ao usurpador a sua voz, o seu aplauso nem a sua cumplicidade.
-* **Segundo, torne o ataque inútil:** Fortaleça corpo, patrimônio, competências e alianças voluntárias de modo que violar você ou sua comunidade tenha custo alto e retorno nulo.
+* **Segundo, torne o ataque inútil:** Ideais sem lastro convidam o predador. Fortaleça corpo, patrimônio, competências e alianças voluntárias de modo que violar você ou sua comunidade tenha custo alto e retorno nulo — não para dominar terceiros, mas para não precisar curvar-se a quem domina.
 * **Terceiro, se a força for inevitável, que seja cirúrgica:** A força só se justifica para conter agressão e proteger direitos — atingindo exclusivamente a ameaça, sem destruir o inocente ao redor e sem jamais se converter em licença para dominar quem já foi contido.
 
 ---
@@ -65,4 +65,7 @@ Reconhecer a própria sacralidade significa jamais se curvar voluntariamente a u
 - Força e hora do dia: o desempenho em esforços máximos curtos, como saltos, arrancadas e contrações isométricas, costuma atingir o pico entre 16h e 20h, e treinar sempre no mesmo horário reduz essa diferença (Gerardo G. Mirizio et al., «Time-of-Day Effects on Short-Duration Maximal Exercise Performance», *Scientific Reports*, 2020; [artigo](https://pmc.ncbi.nlm.nih.gov/articles/PMC7289891)).
 - Ideias distantes: problemas de *insight* foram resolvidos melhor fora do horário em que cada pessoa rende mais (Mareike B. Wieth e Rose T. Zacks, «Time of day effects on problem solving: When the non-optimal is optimal», *Thinking & Reasoning*, 2011).
 - Luz à noite: a luz comum de um cômodo, nas horas antes de dormir, atrasou o início da melatonina e encurtou a sua duração em cerca de 90 minutos (Joshua J. Gooley et al., «Exposure to Room Light before Bedtime Suppresses Melatonin Onset and Shortens Melatonin Duration in Humans», *The Journal of Clinical Endocrinology & Metabolism*, 2011; [artigo](https://pmc.ncbi.nlm.nih.gov/articles/PMC3047226)).
-- Retirar a colaboração: Étienne de La Boétie, *Discurso da servidão voluntária* (c. 1552–1553); Gene Sharp, *The Politics of Nonviolent Action*, 1973; Erica Chenoweth, «The Future of Nonviolent Resistance», *Journal of Democracy*, 2020 ([artigo](https://www.journalofdemocracy.org/articles/the-future-of-nonviolent-resistance/)).
+- Retirar a colaboração: Gene Sharp, *The Politics of Nonviolent Action*, 1973; Erica Chenoweth, «The Future of Nonviolent Resistance», *Journal of Democracy*, 2020 ([artigo](https://www.journalofdemocracy.org/articles/the-future-of-nonviolent-resistance/)).
+- Luz invisível do Sol: sob o espectro solar terrestre de referência ASTM G173 (AM1.5G), 43,1% da energia solar incidente cai na faixa visível (400–700 nm), enquanto cerca de 52% está no infravermelho e cerca de 5% no ultravioleta.
+- Ponto cego e preenchimento: no ponto cego fisiológico da retina, o cérebro infere a continuidade da cena e participantes demonstraram confiar mais no estímulo preenchido internamente do que no estímulo visual externo direto (Benedikt V. Ehinger et al., «Mind over matter: A perceptual decision bias toward filled-in stimuli in the blind spot», *eLife*, 2017; [artigo](https://elifesciences.org/articles/21761)).
+- Passividade padrão e controle aprendido: evidências neurobiológicas indicam que a passividade sob eventos aversivos prolongados é uma resposta padrão não aprendida, superada pela aprendizagem ativa de controle mediada pelo córtex pré-frontal ventromedial (Steven F. Maier e Martin E. P. Seligman, «Learned helplessness at fifty: Insights from neuroscience», *Psychological Review*, 2016; [artigo](https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136/)).

@@ -16,7 +16,7 @@ O Zênite não possui sede central, líder supremo nem monopólio de interpreta�
 
 ## II. As Três Funções do Ginásio Local
 
-Em cada cidade, o Ginásio traduz a ética solar em espaço físico concreto, substituindo o cinza da burocracia por um ambiente de vigor, beleza e utilidade real:
+Em cada cidade, o Ginásio traduz essa ética em espaço físico concreto, substituindo o cinza da burocracia por um ambiente de vigor, beleza e utilidade real:
 
 1. **A Arena (Soberania Física):** Espaço de treinamento de força, resistência e autodefesa proporcional. Onde a saúde e a capacidade de proteger o próprio corpo e os seus deixam de ser teoria e viram cultura visível.
 2. **O Fórum (Soberania Intelectual e Técnica):** Espaço de estudo filosófico, transmissão de ofícios práticos e preservação de habilidades humanas reais. Um ambiente que não forma discípulos obedientes, mas mentes capazes de examinar toda autoridade — inclusive a do próprio Ginásio.
@@ -41,7 +41,7 @@ Toda instituição criada para proteger direitos tende, com o tempo, a colocar a
 
 ## V. Desacoplamento e Resiliência
 
-A ameaça mais silenciosa a uma cidade livre não é apenas a invasão armada, mas a dependência irreversível — o ponto em que desligar um sistema externo (estatal, financeiro ou tecnológico) custa mais do que tolerar a dominação. Por isso, cada Ginásio cultiva a independência prática:
+A ameaça mais silenciosa a uma cidade livre não é apenas a invasão armada, mas a dependência irreversível — o ponto em que desligar um sistema externo (estatal, financeiro ou tecnológico) custa mais do que tolerar a dominação. A rede não busca disputar território pela violência contra aparatos existentes; busca construir uma ordem mais útil, mais confiável e mais resiliente do que eles, tornando a tutela dispensável e a coerção custosa. Por isso, cada Ginásio cultiva a independência prática:
 
 * **Redundância Operacional:** Manter alternativas locais e manuais testadas para funções críticas — comunicação, reserva de valor, produção básica e organização comunitária — para que o desligamento continue viável.
 * **Preservação de Competência Humana:** Praticar regularmente ofícios reais sem dependência cega de automação ou intermediários centralizados, impedindo que o conhecimento prático se perca entre gerações.

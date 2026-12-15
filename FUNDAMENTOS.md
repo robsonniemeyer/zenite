@@ -4,7 +4,7 @@
 
 Há um momento em que o ser humano percebe que viveu pequeno demais para a própria estatura. O Zênite nasce dessa ruptura: uma arquitetura ética e prática dedicada à elevação emocional, moral e física do indivíduo — para além da tutela, do medo e da servidão voluntária.
 
-Evocamos o **Sol**, não como astro de fogo nem como ídolo de pedra, mas como a medida mais alta que a consciência humana consegue visualizar: a clareza que não projeta sombras, o calor que sustenta a vida sem exigir obediência e o padrão moral que permanece intacto acima de qualquer governo, bandeira ou maioria. Sob este céu não há ídolos, líderes infalíveis nem dogmas impostos — apenas a lucidez de quem escolheu governar a si mesmo.
+Evocamos o **Sol**, não como astro de fogo nem como ídolo de pedra, mas como a medida mais alta que a consciência humana consegue visualizar: a clareza que não projeta sombras, o calor que sustenta a vida sem exigir obediência, o padrão moral que permanece intacto acima de qualquer governo, bandeira ou maioria e o limite que impede que quem enxerga longe esmague quem caminha ao lado. Sob este céu não há ídolos, líderes infalíveis nem dogmas impostos — apenas a lucidez de quem escolheu governar a si mesmo.
 
 ---
 
@@ -13,6 +13,7 @@ Evocamos o **Sol**, não como astro de fogo nem como ídolo de pedra, mas como a
 Todos os indivíduos possuem os mesmos direitos fundamentais. Nenhuma diferença de força, riqueza, inteligência, cargo ou popularidade concede a alguém o direito de dispor arbitrariamente da vida, do corpo, da liberdade ou da propriedade legitimamente adquirida de outra pessoa. Legítima é a propriedade cuja origem e cujas transferências podem ser defendidas; a posse atual, sozinha, não prova nada.
 
 * **A força não cria direito:** A capacidade de impor a própria vontade explica como alguém obriga outro ser humano; nunca prova que tenha o direito moral de fazê-lo.
+* **Ninguém enxerga o todo:** Nossos sentidos captam apenas uma fração estreita da realidade; o que não traduzimos em imagem, som, cheiro ou sabor não deixa de existir, apenas permanece oculto a nós. A limitação da percepção humana retira de qualquer autoridade a desculpa da certeza para governar outra pessoa à força.
 * **Consentimento como fundamento:** Cooperação, contratos, comunidades e delegações só são legítimos quando livres, informados e delimitados. A concordância de uma maioria não substitui o consentimento do indivíduo.
 * **Respeito absoluto às crenças:** O Zênite não substitui a fé de ninguém nem exige conversão. Quem tem fé pode reconhecer sob este céu o que a sua tradição chama de sagrado; quem não tem, a ordem natural da cooperação e da lucidez. Ambos caminham juntos sob a mesma medida.
 
@@ -22,7 +23,7 @@ Chamamos o indivíduo soberano de sagrado não por onipotência ou perfeição, 
 
 Um ser humano que reconhece a própria inviolabilidade não se curva voluntariamente diante de nenhum senhor e, pela mesma régua, recusa a tentação de usurpar a soberania alheia. Ele sabe distinguir **adaptar-se** (fazer o necessário para sobreviver e sustentar os seus em um mundo imperfeito, sem coagir ninguém, ainda que isso exija submeter-se a regras que não considera justas) de **render-se** (usar a força contra terceiros ou chamar a coerção de justa).
 
-A saída de uma vida apequenada começa na psicologia de cada pessoa: substituir o medo que obedece pelo governo de si, o ressentimento pela responsabilidade e a passividade pela competência real.
+A saída de uma vida apequenada começa na psicologia e na capacidade concreta de cada pessoa: substituir o medo que obedece pelo governo de si, o ressentimento pela responsabilidade e a passividade pela competência real. Força e competência tornam a autonomia viável, mas jamais conferem direito de domínio: a justiça funda o direito, e o vigor impede que até o ideal mais elevado encolha em fantasia diante de quem recorre à força.
 
 ## III. Das Células às Cidades
 
@@ -42,4 +43,4 @@ A inviolabilidade não depende de força nem de capacidade. Quem ainda não fica
 
 ---
 
-*Estes textos são de domínio público (CC0 1.0) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial.*
+*Estes textos são de domínio público (CC0 1.0) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial. [Fontes e referências](SOURCES.md).*
