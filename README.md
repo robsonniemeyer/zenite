@@ -18,7 +18,7 @@ Mais da metade da luz que o sol derrama sobre a Terra escapa aos nossos olhos. O
 
 Existe uma sacralidade que pertence a cada ser humano pelo simples fato de existir: a **inviolabilidade**. Quem reconhece o próprio valor como sagrado não se curva voluntariamente diante de nenhum senhor. E, se a força bruta um dia o derrubar, ele não se apaixona pela corrente nem se consola com sonhos desarmados de realidade. A força nunca cria direito, mas nenhuma liberdade fica de pé na impotência: ele se adapta para sobreviver, guarda intacta a lucidez e forja corpo, ofício e alianças reais até que o pedestal ceda sob os pés do usurpador.
 
-Pois, como viu La Boétie, todo tirano é um colosso sustentado por mãos emprestadas. Ele vigia com os olhos de quem obedece, golpeia com os braços de quem se omite e pisa as cidades com os pés de quem aceitou o medo como conselheiro. O medo chega antes da escolha — mas é sempre você quem decide se ele governa. **Ou você governa a si mesmo, ou será governado.**
+Pois todo tirano é um colosso sustentado por mãos emprestadas. Ele vigia com os olhos de quem obedece, golpeia com os braços de quem se omite e pisa as cidades com os pés de quem aceitou o medo como conselheiro. O medo chega antes da escolha — mas é sempre você quem decide se ele governa. **Ou você governa a si mesmo, ou será governado.**
 
 Esta não é uma convocação ao ódio, nem um chamado à barbárie. É uma revolução de juízo e de estatura.
 
@@ -28,10 +28,12 @@ Avance para a segunda fronteira: **a sua palavra**. Em um mundo de fraudes e des
 
 Erga a terceira fronteira: **a sua cidade**. Una-se apenas por pacto livre entre iguais, e só por pactos que tenham porta. Construa o que dura, como quem planta uma oliveira sob cuja sombra outros descansarão. A obediência arrancada à força seca no instante em que a ameaça se afasta; a verdadeira grandeza não arrasta — ela convida pela beleza da própria ordem, como o céu estrelado visto longe das cidades: ninguém obriga você a olhá-lo, mas, depois dele, qualquer lâmpada parece o que é.
 
+Tudo o que você não consegue sequer visualizar age sobre a sua mente como se não existisse. É assim que a tutela sobrevive: não apenas fechando portas, mas convencendo você de que não há nada fora da sala. Quando um ser humano enxerga com nitidez uma vida inteira, uma palavra que vale sem ameaça e uma cidade erguida por pactos livres, o feitiço se parte. Sonhar com o mais elevado não é fuga da realidade — é o primeiro esboço de tudo o que pode atravessar para ela.
+
 Traga a fé que você carrega ou a dúvida que você sustenta. O céu não tem dono, e o sol que evocamos não é um astro de fogo nem um ídolo de pedra: é o mais elevado que a consciência humana consegue visualizar — a medida limpa que nenhum governante pode falsificar.
 
 Se estas palavras lhe causarem incômodo ou vertigem, feche esta página. Volte ao conhecido, volte ao cinza, volte à lâmpada. Ninguém vai persegui-lo.
 
 Mas o clarão já aconteceu. Daqui em diante, cada vez que alguém tentar mandar em você invocando um carimbo ou um medo, algo dentro da sua mente vai se lembrar do céu.
 
-A semente já rasgou a terra. O próximo passo é só seu.
+A semente já rasgou a terra. Visualize com nitidez o que merece existir — o convite está aberto, e o próximo passo é só seu.

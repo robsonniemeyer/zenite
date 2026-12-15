@@ -2,7 +2,7 @@
 
 *Arquitetura dos Ginásios e das Cidades Autônomas*
 
-A virtude individual é o alicerce, mas não basta sozinha: precisamos de instituições capazes de conter abusos quando a virtude falha — e desenhadas de tal forma que sua própria continuidade jamais se torne mais importante do que os direitos que deveriam preservar.
+A virtude individual é o alicerce, mas não basta sozinha: precisamos de instituições capazes de conter abusos quando a virtude falha — e desenhadas de tal forma que sua própria continuidade jamais se torne mais importante do que os direitos que deveriam preservar. Esta Carta reúne, sem disfarce, o **horizonte institucional** de uma constelação de cidades autônomas por pactos livres e as **regras prudentes de prática presente** para os Ginásios locais que começam a existir hoje.
 
 ---
 
@@ -26,7 +26,7 @@ Em cada cidade, o Ginásio traduz essa ética em espaço físico concreto, subst
 
 Para que cidades autônomas cooperem em larga escala — comércio, infraestrutura compartilhada e defesa mútua — sem se fundirem em um Estado centralizado, a rede opera por **padrões voluntários e reputação verificável**:
 
-* **Reconhecimento Recíproco:** Cada Ginásio decide, de forma pública, se reconhece os registros de outro. Quem leva consigo um histórico limpo de pactos cumpridos pode apresentá-lo em qualquer ponto da rede, e qualquer um pode conferir de onde ele veio.
+* **Reconhecimento Recíproco:** Cada Ginásio decide, de forma pública, se reconhece os registros de outro. O registro é positivo e pertence ao membro: quem acumula pactos cumpridos pode apresentá-lo em qualquer ponto da rede, e qualquer parte pode verificar sua autenticidade na origem. Para pactos de maior valor, as partes e os Ginásios podem exigir histórico prévio verificado, período de confiança gradual ou apresentação por fiadores voluntários — protegendo a rede contra oportunistas sem criar cadastros públicos de difamação.
 * **Custo Real da Quebra:** Quem quebra um pacto e recusa a reparação definida pela arbitragem não sofre violência: responde segundo a medida da seção VI, cuja sanção máxima é a exclusão da rede.
 * **Alianças de Socorro Mútuo:** Ginásios e cidades podem firmar pactos específicos e com prazo para socorrer uns aos outros diante de agressão comum, desastre ou perseguição, com árbitro escolhido antes de qualquer ação, registro público de cada uso da força, revisão por uma Câmara de fora da aliança e nenhum mandato permanente. Mudar a ordem do mundo não é tarefa dessas alianças: isso se faz retirando a colaboração, pela palavra e pela construção.
 
@@ -52,13 +52,13 @@ A ameaça mais silenciosa a uma cidade livre não é apenas a invasão armada, m
 
 *A medida da reparação*
 
-Toda violação desequilibra a balança: alguém tomou o que não era seu, e alguém perdeu o que era. Fazer justiça é devolver a balança ao nível, sem fazê-la pender para o outro lado. Na tradição zoroastriana, depois da morte, os atos de cada alma eram pesados numa balança de ouro, sob os olhos do guardião dos pactos. A imagem atravessou milênios porque diz o que todos reconhecem: quem tira devolve, e quem quebra repara.
+Toda violação desequilibra a balança: alguém tomou o que não era seu, e alguém perdeu o que era. Fazer justiça é devolver a balança ao nível, sem fazê-la pender para o outro lado. Na tradição zoroastriana, depois da morte, os atos de cada alma eram pesados numa balança de ouro, sob os olhos de Rashnu, Mitra e Sraosha. A imagem atravessou milênios porque diz o que todos reconhecem: quem tira devolve, e quem quebra repara.
 
 * **A Medida:** Quem não viola o consentimento de ninguém só deve o que livremente prometeu. Quem viola deve devolver o que tirou, reparar o dano que causou e cobrir o custo justo do processo. Nada além disso. A tabela de reparação é pública e aceita antes do pacto, e mede o dano, nunca o valor da pessoa.
 * **O Juiz:** Ninguém julga a própria causa, e ninguém é condenado sem ser ouvido. Toda decisão é pública, fundamentada e julga o ato, nunca a pessoa, a sua família ou o seu povo.
 * **Os Degraus:** A resposta sobe aos poucos: o aviso, a reparação, a suspensão do registro e, por fim, a exclusão da rede, que é a sanção máxima. Cada degrau só é usado quando o anterior foi recusado.
 * **A Porta de Volta:** A exclusão tem um prazo máximo, publicado de antemão, e termina antes dele no dia em que a reparação é feita. Quem foi excluído tem direito de recurso à Câmara de outro Ginásio. O registro pertence ao membro e leva consigo a decisão e a reparação cumprida. Cada Ginásio decide se acolhe a decisão de outro; nenhum exclui por ordem alheia.
-* **Nenhuma Justiça pelas Próprias Mãos:** O Zênite é uma filosofia e uma rede de pactos, não um governo paralelo: não aprisiona, não castiga e não cobra pela força, em lugar nenhum. Quando a vítima quiser, o Ginásio leva a denúncia às autoridades que hoje reivindicam o julgamento das agressões. Quem for contido durante uma agressão é entregue a elas sem demora e sem castigo, porque conter não é punir.
+* **Nenhuma Justiça pelas Próprias Mãos:** Por princípio permanente, o Zênite não aprisiona, não castiga o corpo e não cobra pela força em lugar nenhum: nossa justiça é restitutiva e voluntária, jamais vingança nem domínio armado. Por adaptação prudente ao mundo presente, enquanto autoridades estatais reivindicarem o monopólio da contenção penal, o Ginásio encaminha a denúncia a elas quando a vítima desejar e entrega sem demora e sem castigo quem for contido durante uma agressão em curso — porque conter não é punir, e adaptar-se sob força maior não significa legitimá-la.
 * **O que é Proibido:** Castigar o corpo de alguém. Expor alguém antes da decisão. Punir quem não pactuou, ou a família e o grupo de quem errou. Acusar em falso: quem o faz, repara. Usar a exclusão contra quem apenas quis sair.
 * **O Perigo Conhecido:** Diante de quem agride de novo, a rede pode avisar com prova, nunca com boato, e defender-se da agressão em curso. A exclusão não resolve tudo, e o Zênite não finge que resolve.
 * **O Guardião Vigiado:** O árbitro que julga de má-fé repara como qualquer outro. Nenhuma Câmara é única, nenhum cargo é perpétuo. Um tribunal que não pode ser contestado já é o desequilíbrio que combatemos.

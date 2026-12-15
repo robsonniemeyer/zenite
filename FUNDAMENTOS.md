@@ -41,6 +41,15 @@ Quando uma árvore jovem aprende a ficar de pé sozinha, a estaca que a sustenta
 
 A inviolabilidade não depende de força nem de capacidade. Quem ainda não fica de pé, ou já não fica, tem os mesmos direitos de quem corre, e cuidar dele é a primeira obra de uma comunidade livre. A grandeza de alguém se mede pelo modo como trata quem está ao alcance do seu poder.
 
+## V. O Horizonte e o Passo
+
+O Zênite opera às claras em duas camadas que não se contradizem nem se confundem:
+
+* **O Horizonte Civilizacional:** Afirmamos sem meias-palavras o padrão moral completo que orienta esta obra — indivíduos invioláveis, propriedade de origem legítima, cooperação fundada exclusivamente em consentimento livre e o horizonte de comunidades e cidades autônomas governadas por pactos voluntários, sem monopólio coercitivo. Nenhum decreto positivo define os limites da consciência nem do que o ser humano tem o direito de conceber.
+* **A Prática Prudente no Presente:** Agimos hoje no mundo como ele é, e não como se o horizonte já estivesse concluído. Começamos pelo que está inteiramente sob o governo de cada pessoa e de grupos voluntários pacíficos: disciplina corporal, lucidez mental, ofícios independentes, Ginásios locais e pactos civis de alta confiança. Não fazemos justiça pelas próprias mãos, não organizamos força armada nem trocamos a construção paciente pelo confronto estéril.
+
+O que pertence ao horizonte e ainda não é executável com sabedoria hoje permanece dito às claras como direção — nunca oculto como plano secreto, nem amputado por medo da lei vigente. A coerência entre o que dizemos e o que fazemos é a primeira instituição que erguemos.
+
 ---
 
-*Estes textos são de domínio público (CC0 1.0) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial. [Fontes e referências](SOURCES.md).*
+*Estes textos são de domínio público (CC0 1.0) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial. [Fontes e créditos](SOURCES.md).*
