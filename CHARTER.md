@@ -52,7 +52,7 @@ A ameaça mais silenciosa a uma cidade livre não é apenas a invasão armada, m
 
 *A medida da reparação*
 
-Toda violação desequilibra a balança: alguém tomou o que não era seu, e alguém perdeu o que era. Fazer justiça é devolver a balança ao nível, sem fazê-la pender para o outro lado. Na tradição zoroastriana, depois da morte, os atos de cada alma eram pesados numa balança de ouro, sob os olhos de Rashnu, Mitra e Sraosha. A imagem atravessou milênios porque diz o que todos reconhecem: quem tira devolve, e quem quebra repara.
+Toda violação desequilibra a balança: alguém tomou o que não era seu, e alguém perdeu o que era. Fazer justiça é devolver a balança ao nível, sem fazê-la pender para o outro lado. Na tradição zoroastriana, depois da morte, os atos de cada alma eram pesados numa balança de ouro, sob os olhos da justiça imparcial e do guardião dos pactos. A imagem atravessou milênios porque diz o que todos reconhecem: quem tira devolve, e quem quebra repara.
 
 * **A Medida:** Quem não viola o consentimento de ninguém só deve o que livremente prometeu. Quem viola deve devolver o que tirou, reparar o dano que causou e cobrir o custo justo do processo. Nada além disso. A tabela de reparação é pública e aceita antes do pacto, e mede o dano, nunca o valor da pessoa.
 * **O Juiz:** Ninguém julga a própria causa, e ninguém é condenado sem ser ouvido. Toda decisão é pública, fundamentada e julga o ato, nunca a pessoa, a sua família ou o seu povo.
