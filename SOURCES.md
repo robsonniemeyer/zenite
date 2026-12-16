@@ -28,4 +28,4 @@ Referências filosóficas, históricas, institucionais e científicas subjacente
 
 ## Autoria e Licença
 
-Estes textos são de domínio público (**CC0 1.0**) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial.
+Estes textos são de domínio público ([**CC0 1.0**](LICENSE)) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial.

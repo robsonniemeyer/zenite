@@ -52,4 +52,4 @@ O que pertence ao horizonte e ainda não é executável com sabedoria hoje perma
 
 ---
 
-*Estes textos são de domínio público (CC0 1.0) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial. [Fontes e créditos](SOURCES.md).*
+*Estes textos são de domínio público ([CC0 1.0](LICENSE)) e foram produzidos sob direção e revisão humanas com assistência de inteligência artificial. [Fontes e créditos](SOURCES.md).*

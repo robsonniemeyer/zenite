@@ -37,3 +37,7 @@ Se estas palavras lhe causarem incômodo ou vertigem, feche esta página. Volte 
 Mas o clarão já aconteceu. Daqui em diante, cada vez que alguém tentar mandar em você invocando um carimbo ou um medo, algo dentro da sua mente vai se lembrar do céu.
 
 A semente já rasgou a terra. Visualize com nitidez o que merece existir — o convite está aberto, e o próximo passo é só seu.
+
+---
+
+**Continue a leitura:** [Fundamentos](FUNDAMENTOS.md) · [O Códice](CODEX.md) · [A Carta dos Núcleos e Pactos](CHARTER.md) · [Fontes e Créditos](SOURCES.md)
